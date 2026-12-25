@@ -1,3 +1,3 @@
 ## Changelog   
-* 86fc2d0d890ee66d1ffb043faeefb7f69efc7285 feat: [PDO-1311] arcane_api_resource wait에 실패 규칙과 generation 비교 추가 (!15)   
-* 6638e24a5802450284b4a8fe7571c3a7bffaef65 refactor: [PDO-1311] Arcane API client를 Devops/arcane의 arcane-client-go module로 바꿈 (!18)
+* da49d4ef3663bded7772481e332e8bf716527b0e fix(deps): update Go modules for security fixes (!20)   
+* 56164a69d78ce5a418613efc627b42eec048a315 test: arcane 9.24.0 의 OAC 모양에 맞춰 subresource acceptance 기대값 변경 (!19)
